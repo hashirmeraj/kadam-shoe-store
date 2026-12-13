@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KADAM™ — Product Detail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="marquee-track">
+      <span class="marquee-item"><span class="marquee-dot"></span> CASH ON DELIVERY ALL OVER PAKISTAN</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> FREE DELIVERY OVER RS. 6,000</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> 7-DAY FREE SIZE EXCHANGE (NO QUESTIONS)</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> 24-48H DISPATCH FROM LAHORE</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> CASH ON DELIVERY ALL OVER PAKISTAN</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> FREE DELIVERY OVER RS. 6,000</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> 7-DAY FREE SIZE EXCHANGE (NO QUESTIONS)</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> 24-48H DISPATCH FROM LAHORE</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <nav class="nav-links">
+        <a href="index.html#drops">&larr; All Drops</a>
+        <a href="index.html#anatomy">Build</a>
+        <a href="index.html#reviews">Reviews</a>
+        <a href="index.html#faq">COD &amp; Sizing</a>
+      </nav>
+      <a href="index.html#drops" class="icon-btn mobile-menu-btn">&larr; SHOP</a>
+      <a href="index.html" class="brand-logo">KADAM <span class="tm">PK</span></a>
+      <div class="header-actions">
+        <button class="icon-btn" id="sizeGuideOpenBtn" type="button">Size Guide</button>
+        <button class="cart-btn" id="openCartBtn" type="button">
+          <span>BAG</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <div class="container">
+      <a href="index.html">HOME</a> / <a href="index.html#drops">DROP 04</a> / <span id="pdpCrumb">KDM-01</span>
+    </div>
+  </div>
+
+  <!-- Product Detail Layout -->
+  <main class="container">
+    <div class="pdp-grid">
+      <!-- Left: Sticky Gallery -->
+      <div class="pdp-gallery">
+        <div class="pdp-main-img">
+          <img id="pdpMainImg" src="assets/shoe-runner-cream.jpg" alt="Product main view" />
+        </div>
+        <div class="pdp-thumbs" id="pdpThumbs">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+
+      <!-- Right: Conversion Column -->
+      <div class="pdp-info">
+        <div class="pdp-stock-bar">
+          <span class="live-dot" style="background: var(--accent);"></span>
+          <span id="pdpStockText">LOW STOCK // ONLY 4 PAIRS LEFT IN EU 42</span>
+        </div>
+
+        <h1 class="pdp-title" id="pdpTitle">KDM-01 ASPHALT RUNNER</h1>
+        <p class="product-color" id="pdpColor">Bone Cream / Charcoal Suede</p>
+
+        <div class="pdp-price-box">
+          <span class="pdp-price" id="pdpPrice">Rs. 8,490</span>
+          <span class="price-compare" id="pdpCompare">Rs. 10,990</span>
+          <span class="badge badge-save" id="pdpSave">SAVE 23%</span>
+        </div>
+
+        <!-- Hurry / Scarcity CRO Widget -->
+        <div class="hurry-widget" id="hurryWidget">
+          <div class="hurry-top">
+            <span id="hurryStockLabel">HURRY! ONLY 3 PAIRS LEFT IN EU 42 (84% CLAIMED)</span>
+            <span id="hurryViewers">19 VIEWING NOW</span>
+          </div>
+          <div class="hurry-bar-bg">
+            <div class="hurry-bar-fill" id="hurryBarFill"></div>
+          </div>
+          <div class="hurry-meta">
+            <span>SAME-DAY LAHORE DISPATCH ENDS IN:</span>
+            <span class="hurry-countdown" id="hurryCountdown">02:14:38</span>
+          </div>
+        </div>
+
+        <!-- Colorway Swatches -->
+        <div class="pdp-size-header" style="margin-bottom: 8px;">
+          <span>COLORWAY: <strong id="swatchLabel">BONE / CHARCOAL</strong></span>
+        </div>
+        <div class="swatch-row" id="swatchRow">
+          <button type="button" class="swatch-btn active" data-swatch="Bone / Charcoal" aria-label="Bone Charcoal"><span style="background: #DDD8CE;"></span></button>
+          <button type="button" class="swatch-btn" data-swatch="Asphalt Black" aria-label="Asphalt Black"><span style="background: #1C1C1A;"></span></button>
+          <button type="button" class="swatch-btn" data-swatch="Olive / Rust" aria-label="Olive Rust"><span style="background: #515B44;"></span></button>
+        </div>
+
+        <!-- Size Selector -->
+        <div class="pdp-size-header">
+          <span>SELECT SIZE: <strong id="selectedSizeLabel">EU 42 (UK 8)</strong></span>
+          <button type="button" class="size-guide-trigger" id="pdpSizeGuideBtn">Size Chart (EUR / UK / CM)</button>
+        </div>
+
+        <div class="pdp-size-grid" id="pdpSizeGrid">
+          <button type="button" class="pdp-size-btn" data-size="40" data-uk="6">40</button>
+          <button type="button" class="pdp-size-btn" data-size="41" data-uk="7">41</button>
+          <button type="button" class="pdp-size-btn active" data-size="42" data-uk="8">42</button>
+          <button type="button" class="pdp-size-btn" data-size="43" data-uk="9">43</button>
+          <button type="button" class="pdp-size-btn" data-size="44" data-uk="10">44</button>
+        </div>
+
+        <!-- Primary & 1-Click COD CTAs -->
+        <div class="pdp-cta-stack">
+          <div class="pdp-atc-row">
+            <div class="qty-control pdp-qty" aria-label="Quantity">
+              <button type="button" id="pdpQtyMinus">-</button>
+              <span id="pdpQtyVal">1</span>
+              <button type="button" id="pdpQtyPlus">+</button>
+            </div>
+            <button type="button" class="btn-primary" id="pdpAddToCartBtn" style="flex: 1;">
+              Add To Bag &mdash; Rs. 8,490
+            </button>
+          </div>
+          <button type="button" class="btn-secondary" id="pdpBuyCodBtn" style="width: 100%;">
+            Order Cash On Delivery (1-Click)
+          </button>
+        </div>
+
+        <!-- 2x2 Pakistan Delivery & Trust Grid -->
+        <div class="pdp-trust-box">
+          <div class="pdp-trust-title">FAST DELIVERY ACROSS PAKISTAN</div>
+          <div class="pdp-trust-grid">
+            <div>&#10003; Cash on Delivery</div>
+            <div>&#10003; Free Ship Over Rs. 6,000</div>
+            <div>&#10003; 7-Day Free Size Swap</div>
+            <div>&#10003; Open-Parcel Inspection</div>
+          </div>
+        </div>
+
+        <!-- Specs & Return Accordions -->
+        <div class="faq-list" id="pdpAccordions">
+          <div class="faq-item open">
+            <button class="faq-q" type="button" style="font-size: 14px; padding: 14px 0;">
+              <span>Materials &amp; Sole Spec</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p id="pdpDesc">
+                Breathable open-cell ripstop mesh layered with brushed suede overlays, dual-density Phylon midsole, and wet-asphalt rubber outsole.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" style="font-size: 14px; padding: 14px 0;">
+              <span>Open-Parcel COD &amp; 7-Day Swap</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Inspect your pair before paying the rider. Need a different size? We arrange a free doorstep swap within 7 days anywhere in Pakistan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabbed Description, Inline Size Chart & Return Policy (JugarBazar-inspired Structure) -->
+    <section class="pdp-tabs-section">
+      <div class="pdp-tabs-nav" role="tablist">
+        <button type="button" class="pdp-tab-btn active" data-tab="desc">Description &amp; Size Chart</button>
+        <button type="button" class="pdp-tab-btn" data-tab="returns">Return &amp; Refund Policy</button>
+      </div>
+
+      <div class="pdp-tab-panel active" id="tabDesc">
+        <div class="pdp-desc-grid">
+          <div class="pdp-desc-main">
+            <h2 id="descHeading">KDM-01 Asphalt Runner</h2>
+            <p id="pdpDesc" style="color: var(--ink-muted); margin-bottom: 20px;">
+              Breathable open-cell ripstop mesh layered with brushed suede overlays, dual-density Phylon midsole, and wet-asphalt rubber outsole.
+            </p>
+
+            <h3>Key Features</h3>
+            <ul class="pdp-feature-list">
+              <li><strong>All-Day Cushioning:</strong> Dual-density Phylon midsole absorbs concrete impact for 12+ hours.</li>
+              <li><strong>Breathable Upper:</strong> Open-cell ripstop mesh engineered for 40&deg;C Pakistani summers.</li>
+              <li><strong>Stitched Sidewall:</strong> Reinforced cupsole stitching so the sole never peels in monsoon rain.</li>
+              <li><strong>Wet-Grip Outsole:</strong> High-carbon rubber lugs tested on slick marble, tiles, and asphalt.</li>
+            </ul>
+
+            <h3>Perfect For</h3>
+            <ul class="pdp-feature-list" style="margin-bottom: 24px;">
+              <li>Daily campus, studio, and long city walks</li>
+              <li>Clean streetwear rotations with cargos, denim, or relaxed chinos</li>
+              <li>Travel &amp; weekend outings</li>
+            </ul>
+
+            <h3>Product Details</h3>
+            <table class="spec-kv-table">
+              <tbody>
+                <tr><th>Model SKU</th><td id="specSku">KDM-01</td></tr>
+                <tr><th>Upper Material</th><td>Ripstop Mesh &amp; Brushed Suede</td></tr>
+                <tr><th>Sole Unit</th><td>Dual-Density Phylon + Carbon Rubber</td></tr>
+                <tr><th>Weight</th><td>340g (Single Shoe, EU 42)</td></tr>
+                <tr><th>Dispatch</th><td>Same-Day from Gulberg, Lahore</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="pdp-inline-size-box">
+            <h3>Size Chart (US / UK / EU / CM)</h3>
+            <p style="font-size: 13px; color: var(--ink-muted); margin-bottom: 12px;">
+              True to standard EU sizing. Between sizes? Pick the larger size.
+            </p>
+            <table class="size-table">
+              <thead>
+                <tr>
+                  <th>US Size</th>
+                  <th>UK Size</th>
+                  <th>EU Size</th>
+                  <th>Foot Length (cm)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>6</td><td>5.5</td><td><strong>39</strong></td><td>24.0 cm</td></tr>
+                <tr><td>7</td><td>6</td><td><strong>40</strong></td><td>25.0 cm</td></tr>
+                <tr><td>8</td><td>7</td><td><strong>41</strong></td><td>26.0 cm</td></tr>
+                <tr><td>9</td><td>8</td><td><strong>42.5</strong></td><td>27.0 cm</td></tr>
+                <tr><td>10</td><td>9</td><td><strong>44</strong></td><td>28.0 cm</td></tr>
+                <tr><td>11</td><td>10</td><td><strong>45</strong></td><td>29.0 cm</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="pdp-tab-panel" id="tabReturns">
+        <div style="max-width: 72ch;">
+          <h3>7-Day Free Size Exchange &amp; Return Policy</h3>
+          <ul class="pdp-feature-list">
+            <li><strong>7-Day Exchange:</strong> Wrong size? Message us within 7 days of delivery and our rider will swap your pair at your doorstep for free.</li>
+            <li><strong>Open-Parcel COD:</strong> Inspect your pair before paying the TCS or Trax rider anywhere in Pakistan.</li>
+            <li><strong>Condition for Return:</strong> Shoes must be unworn outdoors and returned in the original KADAM box.</li>
+            <li><strong>Fast Refunds:</strong> Prepaid JazzCash/Easypaisa/Bank refunds are processed within 48 hours of pickup.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Complete the Rotation -->
+    <section class="section-pad" style="border-top: 1px solid var(--border);">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">// PAIR IT WITH</span>
+          <h2 class="section-title">More From Drop 04</h2>
+        </div>
+        <a href="index.html#drops" class="btn-secondary" style="padding: 10px 18px; font-size: 12px;">View All &rarr;</a>
+      </div>
+      <div class="product-grid" id="relatedGrid"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top: 0;">
+        <span>&copy; 2026 KADAM FOOTWEAR PAKISTAN.</span>
+        <div class="payment-pills">
+          <span class="payment-pill">CASH ON DELIVERY</span>
+          <span class="payment-pill">JAZZCASH</span>
+          <span class="payment-pill">EASYPAISA</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-header">
+      <h2>Your Bag (<span id="drawerCount">0</span>)</h2>
+      <button class="close-btn" id="closeCartBtn" type="button">&times;</button>
+    </div>
+    <div class="shipping-progress">
+      <div id="shippingMsg">Add Rs. 6,000 for FREE Pakistan delivery</div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="shippingBar"></div>
+      </div>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="drawer-footer">
+      <div class="subtotal-row">
+        <span>SUBTOTAL</span>
+        <span id="cartSubtotal">Rs. 0</span>
+      </div>
+      <p class="drawer-note">Cash on Delivery available. Free size exchange within 7 days.</p>
+      <button class="btn-primary" id="openCheckoutBtn" style="width: 100%;" type="button">
+        Checkout (COD / Card) &rarr;
+      </button>
+    </div>
+  </aside>
+
+  <!-- Express COD Checkout Modal -->
+  <div class="modal" id="checkoutModal">
+    <div class="drawer-backdrop open" id="checkoutBackdrop"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Express COD Checkout</h3>
+        <button class="close-btn" id="closeCheckoutBtn" type="button">&times;</button>
+      </div>
+      <form class="form-grid" id="codOrderForm">
+        <div class="form-row-2">
+          <div class="field">
+            <label for="custName">Full Name</label>
+            <input id="custName" type="text" placeholder="e.g. Hamza Tariq" required />
+          </div>
+          <div class="field">
+            <label for="custPhone">Mobile (WhatsApp)</label>
+            <input id="custPhone" type="tel" placeholder="03XX-XXXXXXX" required />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="field">
+            <label for="custCity">City</label>
+            <select id="custCity" required>
+              <option value="Lahore">Lahore (24h Dispatch)</option>
+              <option value="Karachi">Karachi (2-3 Days)</option>
+              <option value="Islamabad">Islamabad (2-3 Days)</option>
+              <option value="Rawalpindi">Rawalpindi (2-3 Days)</option>
+              <option value="Faisalabad">Faisalabad (2-3 Days)</option>
+              <option value="Other">Other City (3-5 Days)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Order Total</label>
+            <input id="checkoutTotalDisplay" type="text" readonly style="font-family: var(--font-mono); font-weight: 700; background: var(--surface);" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="custAddress">Complete Delivery Address</label>
+          <input id="custAddress" type="text" placeholder="House / Flat #, Street, Sector or Phase" required />
+        </div>
+        <div class="field">
+          <label>Payment Method</label>
+          <div class="payment-options">
+            <button type="button" class="pay-opt active" data-pay="COD">CASH ON DELIVERY</button>
+            <button type="button" class="pay-opt" data-pay="JazzCash">JAZZCASH</button>
+            <button type="button" class="pay-opt" data-pay="Easypaisa">EASYPAISA</button>
+          </div>
+        </div>
+        <button type="submit" class="btn-primary" style="width: 100%; margin-top: 6px;">Confirm Order Now &rarr;</button>
+      </form>
+      <div id="orderSuccessBox" style="display: none; text-align: center; padding: 16px 0;">
+        <div class="badge badge-acid" style="display: inline-block; margin-bottom: 12px;">ORDER CONFIRMED</div>
+        <h4 style="font-family: var(--font-display); font-size: 22px; text-transform: uppercase; margin-bottom: 8px;">Shukriya! We're packing your pair.</h4>
+        <p style="color: var(--ink-muted); font-size: 14px; margin-bottom: 16px;">
+          Tracking ID: <strong class="mono" id="orderTrackingId">KDM-88412</strong><br />
+          You will receive a WhatsApp confirmation shortly.
+        </p>
+        <button type="button" class="btn-secondary" id="doneOrderBtn" style="width: 100%;">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JugarBazar-Style Size Guide Modal -->
+  <div class="modal" id="sizeModal">
+    <div class="drawer-backdrop open" id="sizeBackdrop"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Official Shoe Size Chart</h3>
+        <button class="close-btn" id="closeSizeBtn" type="button">&times;</button>
+      </div>
+
+      <div class="size-tabs">
+        <button type="button" class="size-tab active" data-gender="men">Men's Chart (EU 39–46)</button>
+        <button type="button" class="size-tab" data-gender="women">Women's Chart (EU 36–42)</button>
+      </div>
+
+      <div class="cm-finder">
+        <label for="cmInput" class="mono" style="font-size: 11px; font-weight: 700;">FOOT LENGTH (CM):</label>
+        <input id="cmInput" type="number" step="0.5" min="22" max="29" placeholder="e.g. 26.5" />
+        <span id="cmResult" class="mono" style="font-size: 11px; color: var(--green); font-weight: 700;">Enter CM for exact EU size</span>
+      </div>
+
+      <table class="size-table" id="sizeTableMen">
+        <thead>
+          <tr><th>EUR Size</th><th>UK Size</th><th>US Size</th><th>Foot Length (cm)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>39</strong></td><td>6</td><td>6.5</td><td>24.5 cm</td></tr>
+          <tr><td><strong>40</strong></td><td>6.5</td><td>7</td><td>25.0 cm</td></tr>
+          <tr><td><strong>41</strong></td><td>7</td><td>7.5</td><td>25.5 cm</td></tr>
+          <tr><td><strong>42</strong></td><td>8</td><td>8.5</td><td>26.0 cm</td></tr>
+          <tr><td><strong>43</strong></td><td>8.5</td><td>9</td><td>26.5 cm</td></tr>
+          <tr><td><strong>44</strong></td><td>9</td><td>9.5</td><td>27.0 cm</td></tr>
+          <tr><td><strong>45</strong></td><td>10</td><td>10.5</td><td>27.5 cm</td></tr>
+          <tr><td><strong>46</strong></td><td>11</td><td>11.5</td><td>28.0 cm</td></tr>
+        </tbody>
+      </table>
+
+      <table class="size-table" id="sizeTableWomen" style="display: none;">
+        <thead>
+          <tr><th>EUR Size</th><th>UK Size</th><th>US Size</th><th>Foot Length (cm)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>36</strong></td><td>3.5</td><td>5.5</td><td>22.5 cm</td></tr>
+          <tr><td><strong>37</strong></td><td>4</td><td>6</td><td>23.0 cm</td></tr>
+          <tr><td><strong>38</strong></td><td>5</td><td>7</td><td>23.5 cm</td></tr>
+          <tr><td><strong>39</strong></td><td>6</td><td>8</td><td>24.5 cm</td></tr>
+          <tr><td><strong>40</strong></td><td>6.5</td><td>8.5</td><td>25.0 cm</td></tr>
+          <tr><td><strong>41</strong></td><td>7</td><td>9</td><td>25.5 cm</td></tr>
+          <tr><td><strong>42</strong></td><td>8</td><td>10</td><td>26.0 cm</td></tr>
+        </tbody>
+      </table>
+
+      <div class="measure-box">
+        <h4>How to Measure Your Foot</h4>
+        <ol>
+          <li>Place a blank sheet of paper on a flat floor against a wall.</li>
+          <li>Stand on the paper with your heel firmly touching the wall.</li>
+          <li>Mark the tip of your longest toe and measure the distance in CM.</li>
+          <li><em>Pro Tip:</em> Measure in the evening and use the larger foot measurement.</li>
+        </ol>
+      </div>
+
+      <div class="measure-box">
+        <h4>Sizing &amp; Fit Tips</h4>
+        <ul>
+          <li><strong>Between Sizes?</strong> Always go up to the larger EU size for comfort.</li>
+          <li><strong>Running / Trail:</strong> Go up half/1 size if you wear thick athletic socks.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Bottom Add-To-Cart Bar -->
+  <div class="sticky-pdp-bar" id="stickyPdpBar">
+    <div class="sticky-pdp-left">
+      <img id="stickyImg" src="assets/shoe-runner-cream.jpg" alt="" />
+      <div>
+        <div class="mono" style="font-size: 12px; font-weight: 700;" id="stickyTitle">KDM-01 ASPHALT RUNNER</div>
+        <div class="mono" style="font-size: 11px; color: var(--acid);" id="stickyPrice">Rs. 8,490 &bull; COD READY</div>
+      </div>
+    </div>
+    <button type="button" class="btn-primary" id="stickyAddBtn" style="padding: 11px 20px; font-size: 12px;">
+      Add To Bag &rarr;
+    </button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
